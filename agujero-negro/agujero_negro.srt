@@ -1,0 +1,287 @@
+1
+00:00:01,600 --> 00:00:04,009
+Imagina que estás flotando en el espacio,
+
+2
+00:00:03,859 --> 00:00:07,990
+a millones de kilómetros de casa. Frente a ti hay
+
+3
+00:00:07,839 --> 00:00:10,949
+algo que no puedes ver... porque ni siquiera la luz
+
+4
+00:00:10,799 --> 00:00:15,169
+puede escapar de él. Un agujero negro. Y en unos minutos,
+
+5
+00:00:15,019 --> 00:00:18,890
+vas a caer dentro. Esto es lo que te pasaría,
+
+6
+00:00:18,740 --> 00:00:19,870
+paso a paso.
+
+7
+00:00:21,222 --> 00:00:24,392
+Pero primero, ¿qué es exactamente un agujero negro?
+
+8
+00:00:24,882 --> 00:00:28,412
+Todo empieza con una estrella gigante, al menos veinte
+
+9
+00:00:28,262 --> 00:00:32,012
+veces más masiva que nuestro Sol. Durante millones
+
+10
+00:00:31,862 --> 00:00:36,052
+de años, quema su combustible. Pero cuando se le acaba,
+
+11
+00:00:36,502 --> 00:00:40,332
+su propia gravedad la aplasta. El núcleo colapsa en
+
+12
+00:00:40,182 --> 00:00:44,032
+una fracción de segundo, y las capas exteriores explotan
+
+13
+00:00:43,882 --> 00:00:47,112
+en una supernova. Lo que queda es tanta masa,
+
+14
+00:00:47,402 --> 00:00:50,712
+en un espacio tan pequeño, que la gravedad se vuelve
+
+15
+00:00:50,562 --> 00:00:51,272
+imparable.
+
+16
+00:00:52,498 --> 00:00:56,168
+Empiezas a acercarte. Y lo primero que notas no es
+
+17
+00:00:56,018 --> 00:01:00,288
+oscuridad, sino luz. Alrededor del agujero gira un
+
+18
+00:01:00,138 --> 00:01:02,868
+disco de gas y polvo a velocidades increíbles,
+
+19
+00:01:03,018 --> 00:01:06,548
+calentado a millones de grados. Brilla más que miles
+
+20
+00:01:06,398 --> 00:01:10,808
+de soles juntos. Y detrás de él, el cielo se deforma:
+
+21
+00:01:11,098 --> 00:01:14,248
+las estrellas se estiran en arcos, porque la gravedad
+
+22
+00:01:14,098 --> 00:01:17,148
+dobla la luz, como si fuera una lente gigante.
+
+23
+00:01:18,378 --> 00:01:22,608
+Aquí ocurre algo muy extraño. Cuanto más te acercas,
+
+24
+00:01:22,818 --> 00:01:26,328
+más lento pasa el tiempo para ti, comparado con el
+
+25
+00:01:26,178 --> 00:01:29,908
+resto del universo. Tú no lo notas: tu reloj sigue
+
+26
+00:01:29,758 --> 00:01:33,308
+marcando segundos normales. Pero si tus amigos te
+
+27
+00:01:33,158 --> 00:01:37,568
+observaran desde lejos, verían algo inquietante.
+
+28
+00:01:37,418 --> 00:01:40,008
+Te verían moverte cada vez más despacio,
+
+29
+00:01:40,218 --> 00:01:42,828
+hasta quedarte casi congelado en el borde,
+
+30
+00:01:42,678 --> 00:01:46,088
+mientras tu imagen se vuelve roja y se desvanece.
+
+31
+00:01:46,478 --> 00:01:49,128
+Para ellos, nunca terminarías de caer.
+
+32
+00:01:50,224 --> 00:01:53,674
+Ahora llegas al horizonte de eventos. Es la frontera
+
+33
+00:01:53,524 --> 00:01:57,034
+invisible del agujero negro: el punto de no retorno.
+
+34
+00:01:57,464 --> 00:02:00,954
+Desde aquí, para escapar, tendrías que moverte más
+
+35
+00:02:00,804 --> 00:02:05,054
+rápido que la luz. Y eso es imposible. Lo curioso
+
+36
+00:02:04,904 --> 00:02:08,114
+es que, si el agujero es lo bastante grande,
+
+37
+00:02:08,484 --> 00:02:10,774
+cruzarlo no se siente como nada especial.
+
+38
+00:02:11,364 --> 00:02:14,654
+No hay muro, no hay alarma. Simplemente,
+
+39
+00:02:15,004 --> 00:02:18,234
+todos los caminos posibles ahora apuntan hacia adentro.
+
+40
+00:02:19,385 --> 00:02:22,035
+Pero la gravedad tiene un último truco.
+
+41
+00:02:22,325 --> 00:02:25,015
+Imagina que caes con los pies por delante.
+
+42
+00:02:25,505 --> 00:02:28,435
+Tus pies están más cerca del centro que tu cabeza,
+
+43
+00:02:28,745 --> 00:02:32,095
+así que la gravedad tira de ellos con mucha más fuerza.
+
+44
+00:02:32,665 --> 00:02:36,255
+El resultado: te estiras a lo largo, y te comprimes
+
+45
+00:02:36,105 --> 00:02:40,215
+por los lados, como un fideo. Los científicos lo llaman,
+
+46
+00:02:40,405 --> 00:02:44,515
+literalmente, espaguetificación. En un agujero negro
+
+47
+00:02:44,365 --> 00:02:48,195
+pequeño, esto pasaría incluso antes de llegar al horizonte.
+
+48
+00:02:49,420 --> 00:02:53,130
+Y aquí está la clave: no todos los agujeros negros
+
+49
+00:02:52,980 --> 00:02:56,530
+son iguales. Uno de masa estelar podría medir apenas
+
+50
+00:02:56,380 --> 00:02:59,810
+sesenta kilómetros de ancho. Pero en el centro de
+
+51
+00:02:59,660 --> 00:03:02,710
+nuestra galaxia hay un monstruo llamado Sagitario
+
+52
+00:03:02,560 --> 00:03:05,730
+A estrella, con la masa de cuatro millones de soles.
+
+53
+00:03:06,140 --> 00:03:09,690
+Y existen otros aún más grandes, de miles de millones
+
+54
+00:03:09,540 --> 00:03:13,190
+de soles, más anchos que todo nuestro sistema solar.
+
+55
+00:03:13,040 --> 00:03:17,330
+Paradójicamente, en los más grandes, podrías cruzar
+
+56
+00:03:17,180 --> 00:03:19,510
+el horizonte sin sentir ese estiramiento.
+
+57
+00:03:20,768 --> 00:03:24,638
+¿Y qué hay adentro? Aquí, la física que conocemos
+
+58
+00:03:24,488 --> 00:03:27,718
+se rompe. Según la relatividad de Einstein,
+
+59
+00:03:27,888 --> 00:03:31,438
+toda la materia termina en un punto de densidad infinita:
+
+60
+00:03:31,768 --> 00:03:35,618
+la singularidad. Pero muchos físicos creen que eso
+
+61
+00:03:35,468 --> 00:03:37,938
+solo significa que nos falta una teoría.
+
+62
+00:03:38,388 --> 00:03:41,278
+Algunos proponen que la información de todo lo que
+
+63
+00:03:41,128 --> 00:03:44,218
+cae queda grabada en el borde, como un holograma.
+
+64
+00:03:44,668 --> 00:03:48,338
+Otros, que podría haber túneles hacia otras regiones
+
+65
+00:03:48,188 --> 00:03:51,518
+del universo. La verdad es que nadie lo sabe todavía.
+
+66
+00:03:52,948 --> 00:03:55,898
+Así que la próxima vez que mires al cielo de noche,
+
+67
+00:03:56,148 --> 00:03:58,878
+recuerda que ahí afuera, en la oscuridad,
+
+68
+00:03:59,188 --> 00:04:01,418
+hay lugares donde el tiempo se detiene,
+
+69
+00:04:01,648 --> 00:04:05,098
+y el espacio se dobla sobre sí mismo. Lugares que
+
+70
+00:04:04,948 --> 00:04:06,998
+guardan el mayor misterio del universo.
+
+71
+00:04:07,528 --> 00:04:11,418
+Si te gustó este viaje, suscríbete y activa la campanita,
+
+72
+00:04:11,628 --> 00:04:14,878
+porque el próximo destino será todavía más extraño.

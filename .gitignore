@@ -1,0 +1,26 @@
+# Rendered videos and intermediate render chunks (regenerate with render.py + tools/build.sh)
+*.mp4
+segs/
+stills/
+
+# Generated audio mixes (regenerate with audio.py)
+**/audio/mix.wav
+**/audio/mix.m4a
+
+# Caches, logs and Python bytecode
+cache_star.npy
+__pycache__/
+*.pyc
+*.log
+
+# Generated subtitle scripts for Shorts
+shorts/*.ass
+
+# Downloaded TTS voice models
+voices/
+*.onnx
+*.onnx.json
+
+# Secrets / local environment
+.env
+.env.*

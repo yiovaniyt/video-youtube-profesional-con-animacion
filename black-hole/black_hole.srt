@@ -1,0 +1,283 @@
+1
+00:00:01,600 --> 00:00:04,850
+Imagine you're floating in space, millions of miles
+
+2
+00:00:04,700 --> 00:00:07,810
+from home. In front of you is something you can't
+
+3
+00:00:07,660 --> 00:00:10,089
+see... because not even light can escape from it.
+
+4
+00:00:10,419 --> 00:00:13,669
+A black hole. And in a few minutes, you're going to
+
+5
+00:00:13,519 --> 00:00:16,869
+fall in. This is exactly what would happen to you,
+
+6
+00:00:16,980 --> 00:00:17,809
+step by step.
+
+7
+00:00:18,785 --> 00:00:21,395
+But first, what exactly is a black hole?
+
+8
+00:00:21,845 --> 00:00:25,115
+It all starts with a giant star, at least twenty times
+
+9
+00:00:24,965 --> 00:00:28,255
+more massive than our Sun. For millions of years,
+
+10
+00:00:28,445 --> 00:00:31,475
+it burns its fuel. But when the fuel runs out,
+
+11
+00:00:31,625 --> 00:00:35,015
+its own gravity crushes it. The core collapses in
+
+12
+00:00:34,865 --> 00:00:38,235
+a fraction of a second, and the outer layers explode
+
+13
+00:00:38,085 --> 00:00:41,635
+in a supernova. What's left is so much mass,
+
+14
+00:00:41,485 --> 00:00:44,855
+packed into such a tiny space, that gravity becomes
+
+15
+00:00:44,705 --> 00:00:45,355
+unstoppable.
+
+16
+00:00:46,633 --> 00:00:49,843
+You start to get closer. And the first thing you notice
+
+17
+00:00:49,693 --> 00:00:53,703
+isn't darkness. It's light. Around the hole spins
+
+18
+00:00:53,553 --> 00:00:57,463
+a disk of gas and dust, moving at incredible speeds,
+
+19
+00:00:57,693 --> 00:01:00,823
+heated to millions of degrees. It shines brighter
+
+20
+00:01:00,673 --> 00:01:04,123
+than thousands of suns combined. And behind it,
+
+21
+00:01:04,153 --> 00:01:07,023
+the sky warps: the stars stretch into arcs,
+
+22
+00:01:06,873 --> 00:01:09,763
+because gravity bends light, like a giant lens.
+
+23
+00:01:11,021 --> 00:01:14,671
+Here, something very strange happens. The closer you
+
+24
+00:01:14,521 --> 00:01:17,791
+get, the slower time passes for you, compared to the
+
+25
+00:01:17,641 --> 00:01:20,331
+rest of the universe. You don't notice it:
+
+26
+00:01:20,501 --> 00:01:22,651
+your watch keeps ticking normal seconds.
+
+27
+00:01:23,081 --> 00:01:25,531
+But if your friends were watching from far away,
+
+28
+00:01:25,781 --> 00:01:28,891
+they'd see something unsettling. They'd see you moving
+
+29
+00:01:28,741 --> 00:01:32,291
+slower and slower, until you're almost frozen at the
+
+30
+00:01:32,141 --> 00:01:35,271
+edge, while your image turns red and fades away.
+
+31
+00:01:35,121 --> 00:01:37,871
+For them, you would never finish falling.
+
+32
+00:01:39,031 --> 00:01:42,221
+Now you reach the event horizon. It's the invisible
+
+33
+00:01:42,071 --> 00:01:45,121
+boundary of the black hole: the point of no return.
+
+34
+00:01:45,611 --> 00:01:48,701
+From here, to escape, you'd have to move faster than
+
+35
+00:01:48,551 --> 00:01:52,301
+light. And that's impossible. The strange thing is,
+
+36
+00:01:52,471 --> 00:01:55,761
+if the black hole is big enough, crossing it doesn't
+
+37
+00:01:55,611 --> 00:01:58,521
+feel like anything special. There's no wall.
+
+38
+00:01:59,051 --> 00:02:03,321
+No alarm. Simply, every possible path now points inward.
+
+39
+00:02:04,484 --> 00:02:08,034
+But gravity has one last trick. Imagine you're falling
+
+40
+00:02:07,884 --> 00:02:11,254
+feet first. Your feet are closer to the center than
+
+41
+00:02:11,104 --> 00:02:13,934
+your head, so gravity pulls on them much harder.
+
+42
+00:02:14,424 --> 00:02:17,014
+The result: you get stretched lengthwise,
+
+43
+00:02:16,864 --> 00:02:19,514
+and squeezed from the sides, like a noodle.
+
+44
+00:02:20,104 --> 00:02:23,134
+Scientists literally call this spaghettification.
+
+45
+00:02:23,604 --> 00:02:26,734
+In a small black hole, this would happen even before
+
+46
+00:02:26,584 --> 00:02:27,514
+you reached the horizon.
+
+47
+00:02:28,860 --> 00:02:31,930
+And here's the key: not all black holes are the same.
+
+48
+00:02:32,340 --> 00:02:35,350
+A stellar mass black hole might be just forty miles
+
+49
+00:02:35,200 --> 00:02:39,130
+across. But at the center of our galaxy sits a monster
+
+50
+00:02:38,980 --> 00:02:42,450
+called Sagittarius A star, with the mass of four million
+
+51
+00:02:42,300 --> 00:02:45,910
+suns. And there are even bigger ones, billions of
+
+52
+00:02:45,760 --> 00:02:49,210
+times the mass of the Sun, wider than our entire solar
+
+53
+00:02:49,060 --> 00:02:52,270
+system. Paradoxically, in the biggest ones,
+
+54
+00:02:52,540 --> 00:02:54,850
+you could cross the horizon without feeling that stretch
+
+55
+00:02:54,700 --> 00:02:55,170
+at all.
+
+56
+00:02:56,204 --> 00:02:59,634
+So what's inside? Here, the physics we know breaks
+
+57
+00:02:59,484 --> 00:03:02,794
+down. According to Einstein's relativity,
+
+58
+00:03:03,224 --> 00:03:06,754
+all matter ends up in a single point of infinite density:
+
+59
+00:03:07,104 --> 00:03:10,394
+the singularity. But many physicists believe that
+
+60
+00:03:10,244 --> 00:03:13,554
+just means we're missing a theory. Some propose that
+
+61
+00:03:13,404 --> 00:03:16,734
+the information of everything that falls in is recorded
+
+62
+00:03:16,584 --> 00:03:20,234
+on the edge, like a hologram. Others, that there could
+
+63
+00:03:20,084 --> 00:03:22,214
+be tunnels to other regions of the universe.
+
+64
+00:03:22,804 --> 00:03:24,994
+The truth is, nobody knows yet.
+
+65
+00:03:26,135 --> 00:03:28,325
+So the next time you look up at the night sky,
+
+66
+00:03:28,595 --> 00:03:30,505
+remember that out there, in the darkness,
+
+67
+00:03:30,695 --> 00:03:32,925
+there are places where time stands still,
+
+68
+00:03:32,775 --> 00:03:36,385
+and space folds in on itself. Places that hold the
+
+69
+00:03:36,235 --> 00:03:39,565
+greatest mystery in the universe. If you enjoyed this
+
+70
+00:03:39,415 --> 00:03:42,725
+journey, subscribe and hit the bell, because the next
+
+71
+00:03:42,575 --> 00:03:44,605
+destination will be even stranger.
